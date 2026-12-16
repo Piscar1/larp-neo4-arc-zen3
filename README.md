@@ -54,6 +54,11 @@ cargo build --release -p larp
 
 Copy `target\zen3\larp.exe` (or `target\release\larp.exe`) into `bin\larp-neo4-zen3.exe` alongside `D3D12\`, `xess\`, `shader-replace\`, `dxcompiler.dll`, `dxil.dll`, and `SDL3.dll`.
 
+## Known Issues
+
+- **Visual bugs:** minor lighting, shadow, or volumetric artifacts may occur in some scenes/interiors (setting `volumetrics_quality = low` and `volumetrics_lighting_quality = low` in `settings.ini` helps with sun rays bleeding indoors).
+- **FPS drops in crowds and shootouts:** native FPS can drop noticeably during heavy firefights and dense NPC crowds due to GPU compute / CPU load.
+
 ## Credits & License
 
 Built on top of **LarpCity / LARP Neo4** (`Larp On Arc` / `victory-intelgarcha`), **VIctory**, **Darner**, **amer**, and **vodka**.  
