@@ -1,0 +1,13 @@
+/target
+**/*.rs.bk
+/D3D12/
+/xess/
+/cache/
+/data/
+/logs/
+/mods/
+/*.dll
+/*.log
+/*.dmp
+
+
